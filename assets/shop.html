@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title> LETS-BID</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="http://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+</head>
+<body>
+
+
+  <!-- HEADER -->
+  
+
+    
+ <section id="header">
+  <div class="brand ">ELITE <span>BID</span></div>
+  
+
+<!-- NAVBAR -->
+
+    <ul id="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="shop.html">Auction</a></li>
+        <li><a href="about.html">about</a></li>
+        <li><a href="contact.html">contact</a></li>
+        <li><a href="cart.html"><i class="fa-duotone fa-solid fa-bag-shopping fa-bounce"></i></i></a></li>
+ 
+    </ul>
+ </div>
+</section>
+
+<!-- hello-->
+
+
+    
+<section id="banner" class="section-m1">
+ <h3>Bid & Win Exclusive Items</h3>
+ <h2>Auction live Now - <span>Discounts on Rare collectibles</span></h2>
+ <p>Place your bids before they are gone!!</p>
+ 
+</section>
+
+
+<!-- PRODUCTS -->
+
+
+<section id="product1" >
+  <h2> LIVE AUCTIONS</h2>
+
+<div class="pro-container" >
+  <div class="pro">
+    <img src="img/pro1.jpg" alt="">
+    <div class="des">
+       <h3>Lamborghini Aventador</h3>
+        <h4 id="bid1">$500,000</h4>
+        <p>6.5L V12 engine,730 horsepower,Carbonfiber body,Advanced aerodynamics,Highperformance racing
+Luxury supercar driving,</p>
+      <span id="time1"></span>
+      <div class="star">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+       <button onclick="bid(1)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+   
+  <div class="pro">
+    <img src="img/pro2.jpg"alt="">
+    <div class="des">
+        <h4 id="bid2">Bugatti Chiron</h4>
+      <span id="time2">$3,000,000</span>
+      <p>8.0L quad-turbo W16 engine
+1500 horsepower Top speed over 420 km/h
+Functions Ultra-high speed performance
+Luxury hypercar</p>
+      <div class="star">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+       <button onclick="bid(2)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+
+  <div class="pro">
+    <img src="img/pro3.jpg" alt="">
+    <div class="des">
+      
+       <h3>Chevrolet Bel Air(Vintage Car)</h3>
+        <h4 id="bid3">$120,000</h4>
+        <p>V8 engine Classic chrome styling Vintage American design Functions Collector classic car
+Vintage show vehicle</p>
+      <span id="time3"></span>
+      <div class="star">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>          
+      </div>
+       <button onclick="bid(3)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+  
+  <div class="pro">
+    <img src="img/pro4.jpeg" alt="">
+    <div class="des">
+     
+       <h3>Kawasaki Ninja H2</h3>
+        <h4 id="bid4">$30,000</h4>
+        <p>998cc supercharged engine Carbon fiber body Advanced traction control High-speed sport riding
+Track racing</p>
+      <span id="time4"></span>
+      <div class="star">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+       <button onclick="bid(4)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+   
+  <div class="pro">
+    <img src="img/pro5.jpg" alt="">
+    <div class="des">
+     
+       <h3>BMW R18</h3>
+        <h4 id="bid5">$200,000</h4>
+        <p>1802cc boxer engine Classic cruiser styling Premium comfort seat Functions Long-distance touring Luxury cruiser riding</p>
+      <span id="time5"></span>
+      <div class="star">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+       <button onclick="bid(5)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+
+  <div class="pro">
+    <img src="img/pro6.jpg" alt="">
+    <div class="des">
+     
+       <h3>Harley‑Davidson Knucklehead</h3>
+        <h4 id="bid6">$150,000</h4>
+        <p>61 cubic inch V-twin engine Vintage steel frame Classic motorcycle design Functions Vintage collector bike Motorcycle showpiece</p>
+      <span id="time6"></span>
+       <div class="star">       
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+   </div>  
+       <button onclick="bid(6)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+  <div class="pro">
+    <img src="img/pro7.jpg" alt="">
+    <div class="des">
+     
+       <h3>Barcelona Chair</h3>
+        <h4 id="bid7">$8,000</h4>
+        <p>Stainless steel frame Premium leather cushions Modern luxury design Function Luxury living-room furniture</p>
+      <span id="time7"></span>
+      <div class="star">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+       <button onclick="bid(7)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+   
+  <div class="pro">
+    <img src="img/pro8.jpg" alt="">
+    <div class="des">
+       <h3>Le Rêve (Pablo Picasso:1932)</h3>
+    
+        <h4 id="bid8">$155,000</h4>
+        <p>Oil painting in Cubist style Painted in a single afternoon Portrait of Marie-Thérèse Walte</p>
+      <span id="time8"></span>
+      <div class="star">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+       <button onclick="bid(8)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+
+  <div class="pro">
+    <img src="img/pro9.jpg" alt="">
+    <div class="des">
+       <h3>Otahi (Paul Gauguin:1893)</h3>
+        <h4 id="bid9">$120,000</h4>
+        <p>Oil on canvas Painted during Gauguin’s stay in Tahiti Post-Impressionist style</p>
+      <span id="time9"></span>
+      <div class="star">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>          
+      </div>
+       <button onclick="bid(9)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+  
+  <div class="pro">
+    <img src="img/pro10.webp" alt="">
+    <div class="des">
+     
+       <h3>Diamond Tennis Ring</h3>
+        <h4 id="bid10">$50,000</h4>
+        <p>Continuous diamond line White gold or platinum Elegant minimal design Functions Luxury fashion accessory Formal jewelry</p>
+      <span id="time10"></span>
+      <div class="star">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+       <button onclick="bid(10)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+   
+  <div class="pro">
+    <img src="img/pro11.jpg" alt="">
+    <div class="des">
+       <h3>Vintage Pearl Necklace</h3>
+        <h4 id="bid11">$100,000</h4>
+        <p>Natural saltwater pearls Diamond clasp Classic vintage design Functions Luxury fashion jewelry Vintage collectible</p>
+      <span id="time11"></span>
+      <div class="star">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+       <button onclick="bid(11)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+
+  <div class="pro">
+    <img src="img/pro12.webp" alt="">
+    <div class="des"></div>
+       <h3>Cartier diamond Bracelet</h3>
+        <h4 id="bid12">$30,000</h4>
+        <p>18K yellow, white, or rose gold Iconic screw-lock design Some versions include diamonds Functions Luxury fashion jewelry Symbol of commitment and luxury</p>
+      <span id="time12"></span>
+      
+       <div class="star">       
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+   </div>  
+       <button onclick="bid(12)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+
+<div class="pro">
+    <img src="img/pro13.jpg" alt="">
+    <div class="des">
+    
+       <h3>Chesterfield Leather Sofa</h3>
+        <h4 id="bid13">$10,000</h4>
+        <p>Deep button tufting Rolled arms Premium leather Function Classic luxury sofa for living rooms</p>
+      <span id="time13"></span>
+       <div class="star">       
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+   </div>  
+       <button onclick="bid(13)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+
+  <div class="pro">
+    <img src="img/pro14.jpg" alt="">
+    <div class="des">
+  
+       <h3>Patek Philippe Nautilus 5711</h3>
+        <h4 id="bid14">$1,619,000</h4>
+        <p>Automatic mechanical movement Stainless steel or platinum case 40 mm case diameter Date display and sapphire crystal Functions
+High-precision timekeeping Luxury fashion accessory Collector investment watch</p>
+      <span id="time14"></span>
+       <div class="star">       
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+   </div>  
+       <button onclick="bid(14)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+  <div class="pro">
+    <img src="img/pro15.jpg" alt="">
+    <div class="des">
+     
+       <h3>Rolex Daytona Platinum</h3>
+        <h4 id="bid15">$100,000</h4>
+        <p>Platinum case and bracelet Automatic chronograph movement Cerachrom ceramic bezel
+Water resistance up to 100 m Functions Professional racing stopwatch Luxury everyday watch</p>
+        
+      <span id="time15"></span>
+
+       <div class="star">       
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+   </div>  
+       <button onclick="bid(15)">place bid</button>
+    </div>
+    <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+  </div>
+</div>
+</section>
+
+
+
+<section id="sign-up" class="section-p1 section-m1">
+  <div class="new sign in">
+    <h4>Sign up to start bidding</h4>
+    <P>Get e-mail updates about our <span>latest live Auctions</span></P>
+ 
+  </div>
+<div class="form">
+  <input type="text" placeholder="your email address">
+  <button class="normal">Sign Up</button>
+
+</div>
+</section>
+
+ <footer class="section-p1">
+<div class="col">
+  <div class="brand">ELITE <span>BID</span></div>
+  <h4>contact</h4>
+  <p><strong>Addess:</strong> s62 digh road, street 32  , karachi</p>
+ <p><strong>Phone:</strong> 09 0865 876 / (091) 8654 383</p>
+ <p><strong>Hours:</strong>10:00-18:00, mon - sat</p>
+ <div class="follow us"></div>
+ <h4>Follow Us</h4>
+ <div class="icons">
+  <i class="fab fa-facebook-f"></i>
+  <i class="fab fa-twitter"></i>
+  <i class="fab fa-instagram"></i>
+  <i class="fab fa-pinterest-p"></i>
+  <i class="fab fa-youtube"></i>
+ </div>
+</div>
+<div class="col">
+  <h4> My Account</h4>
+  <a href="#"> About Us</a>
+  <a href="#"> Delivery information</a>
+  <a href="#"> Privacy policy</a> 
+  <a href="#"> Terms & Conditions </a>
+  <a href="#"> Contact Us</a>
+
+</div>
+<div class="col install ">
+ <h4>Install App</h4>
+ <p>From App Store or Google play</p>
+ <div class="row">
+  <img src="img" alt="">
+  <img src="img" alt="">
+</div>
+ <p>Secured Payment Gateways</p>
+ <img src="img/" alt="">
+</div>
+<div class="copyright">
+  <h6>@ 2026, Elite Bid live Auctions - etc copyright </h6>
+
+</div>
+ </footer>
+    <script src="script.js"></script>
+    
+</body>
+</html>
